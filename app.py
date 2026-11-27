@@ -26,7 +26,7 @@ def get_artifacts():
     return load_artifacts()
 
 
-st.title("Customer Churn Risk")
+st.title("Intelligent Customer Churn Risk Analysis System")
 
 if not REPORT_PATH.exists() or not (C.MODELS_DIR / "churn_model.pkl").exists():
     st.error("Model or report not found. Run `python run_pipeline.py` first.")
